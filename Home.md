@@ -1,6 +1,6 @@
 # Final Fantasy V Challenge Pack
 
-## Downloads
+## Download
 
 https://www.romhacking.net/translations/7358/
 
