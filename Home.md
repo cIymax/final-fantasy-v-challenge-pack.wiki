@@ -5,7 +5,7 @@
 https://www.romhacking.net/translations/7358/
 
 ## Pack Info
-- Serving as the base hack of Whirlwind, this suite of improvement hacks cater to players wanting to tackle challenge runs with the benefit of enforcement on a hack level.
+- Serving as the base hack of [Whirlwind](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki), this suite of improvement hacks cater to players wanting to tackle challenge runs with the benefit of enforcement on a hack level.
 - Say goodbye to having to continually kill off party members whenever they’re revived following a story beat, just to maintain a solo challenge, for instance.
 - Bid farewell to a mere honor system of limiting yourself to a single job during the entirety of a run, for example.
 - Use only with RPGe’s FFV translation.
