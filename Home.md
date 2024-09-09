@@ -1,5 +1,8 @@
 # Final Fantasy V Challenge Pack
 
+## Discord for Technical Support
+Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
+
 ## Patch info
 Use only with RPGe [translation](https://www.romhacking.net/translations/353/).
 
