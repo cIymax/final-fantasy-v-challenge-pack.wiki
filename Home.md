@@ -33,3 +33,8 @@ C. Four-Character, One-Job Challenge Edition v0.32
 1. All jobs available from the start.
 1. Pick a job before entering the first battle. This will be your party’s job for the entire run.
 1. Characters who join your party will be auto-assigned the job that you picked.
+
+## Derivative Hack
+
+### FFV: Whirlwind
+https://github.com/cIymax/final-fantasy-v-whirlwind/wiki
