@@ -7,7 +7,6 @@ Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 1. Use over RPGe [translation](https://www.romhacking.net/translations/353/) of FFV(J) with CRC32 of C1BC267D
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [Snes9x EX+](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus) (Android)
-1. Once achievements are available, if going for them, use RetroArch with Mesen-S core or get suggestions from our Discord members.
 
 ## Download
 
