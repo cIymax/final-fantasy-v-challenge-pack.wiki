@@ -1,5 +1,8 @@
 # Final Fantasy V Challenge Pack
 
+![](https://www.romhacking.net/translations/snes/images/7358screenshot1.png)
+![](https://www.romhacking.net/translations/snes/images/7358screenshot1.png)
+
 ## Discord for Technical Support
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 
