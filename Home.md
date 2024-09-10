@@ -20,20 +20,20 @@ https://www.romhacking.net/translations/7358/
 - Say goodbye to having to continually kill off party members whenever they’re revived following a story beat, just to maintain a solo challenge, for instance.
 - Bid farewell to a mere honor system of limiting yourself to a single job during the entirety of a run, for example.
 
-## 1CAJ Challenge
+### 1CAJ Challenge
 A. One-Character, All-Job Challenge Edition v0.28
 1. All jobs available from the start.
 1. Only Bartz will show up in battle and in menus during the entire run. Yes, this includes the Galuf rescue and Fork Tower.
 1. When a new member joins your party, the new member’s equips will be placed in your inventory, so Bartz can use them.
 
-## 1C1J Challenge
+### 1C1J Challenge
 B. One-Character, One-Job Challenge Edition v0.31
 1. All jobs available from the start.
 1. Pick your job before entering the first battle. This will be your job for the entire run.
 1. Only Bartz will show up in battle and in menus during the entire run. Yes, this includes the Galuf rescue and Fork Tower.
 1. When a new member joins your party, the new member’s equips will be placed in your inventory, so Bartz can use them.
 
-## 4C1J Challenge
+### 4C1J Challenge
 C. Four-Character, One-Job Challenge Edition v0.32
 1. All jobs available from the start.
 1. Pick a job before entering the first battle. This will be your party’s job for the entire run.
