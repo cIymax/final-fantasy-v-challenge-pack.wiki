@@ -25,7 +25,7 @@ A. One-Character, All-Job Challenge Edition v0.28
 1. All jobs available from the start.
 1. Only Bartz will show up in battle and in menus during the entire run. Yes, this includes the Galuf rescue and Fork Tower.
 1. When a new member joins your party, the new member’s equips will be placed in your inventory, so Bartz can use them.
-1. Dev builds lets you pick solo character.
+1. Dev build lets you pick solo character.
 
 ### 1C1J Challenge
 B. One-Character, One-Job Challenge Edition v0.31
@@ -33,7 +33,7 @@ B. One-Character, One-Job Challenge Edition v0.31
 1. Pick your job before entering the first battle. This will be your job for the entire run.
 1. Only Bartz will show up in battle and in menus during the entire run. Yes, this includes the Galuf rescue and Fork Tower.
 1. When a new member joins your party, the new member’s equips will be placed in your inventory, so Bartz can use them.
-1. Dev builds lets you pick solo character.
+1. Dev build lets you pick solo character.
 
 ### 4C1J Challenge
 C. Four-Character, One-Job Challenge Edition v0.32
