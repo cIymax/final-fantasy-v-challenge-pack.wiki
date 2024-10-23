@@ -3,7 +3,7 @@
 ![](https://www.romhacking.net/translations/snes/images/7358screenshot1.png)
 ![](https://www.romhacking.net/translations/snes/images/7358screenshot2.png)
 
-## A. Discord for Technical Support
+## A. Community Discord
 Final Fantasy V Central - brought to you by the Whirlwind community
 
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
