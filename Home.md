@@ -51,3 +51,8 @@ TBD: awaiting approval
 
 ### FFV: Whirlwind
 https://github.com/cIymax/final-fantasy-v-whirlwind/wiki
+
+## G. Related Hacks
+
+### Mime Galuf Battle Sprites in FFV
+https://www.romhacking.net/hacks/8668/
