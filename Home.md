@@ -4,9 +4,7 @@
 ![](https://www.romhacking.net/translations/snes/images/7358screenshot2.png)
 
 ## A. Community Discord
-Final Fantasy V Central - brought to you by the Whirlwind community
-
-Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
+Final Fantasy V Central - brought to you by the Whirlwind community [non-expiring [invite](https://discord.gg/8S2PXDAGvB)]
 
 ## B. Patch info
 1. Use over RPGe [translation](https://www.romhacking.net/translations/353/) of FFV(J) with CRC32 of C1BC267D
