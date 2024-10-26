@@ -11,9 +11,13 @@ Final Fantasy V Central - brought to you by the Whirlwind community [non-expirin
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [Snes9x EX+](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus) (Android)
 
-## C. Download
+## C. Available Builds
+
+Release
 
 https://www.romhacking.net/translations/7358/
+
+Dev builds available via Discord
 
 ## D. Pack Info
 - Serving as the base hack of [Whirlwind](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki), this suite of improvement hacks cater to players wanting to tackle challenge runs with the benefit of enforcement on a hack level.
