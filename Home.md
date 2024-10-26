@@ -14,7 +14,6 @@ Final Fantasy V Central - brought to you by the Whirlwind community [non-expirin
 ## C. Available Builds
 
 Release
-
 https://www.romhacking.net/translations/7358/
 
 Dev builds available via Discord
