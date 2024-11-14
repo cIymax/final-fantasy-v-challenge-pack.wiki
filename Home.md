@@ -18,7 +18,7 @@ Release
 https://www.romhacking.net/translations/7358/
 
 
-Other authorized hosts: RHDI
+Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/AI1mBZMBIJ1dLCzKbqIZ)
 
 Dev builds available via Discord
 
