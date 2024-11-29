@@ -17,8 +17,7 @@ Release
 
 https://www.romhacking.net/translations/7358/
 
-
-Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/AI1mBZMBIJ1dLCzKbqIZ)
+Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/AI1mBZMBIJ1dLCzKbqIZ), [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-challenge-pack-snes/)
 
 Dev builds available via Discord
 
